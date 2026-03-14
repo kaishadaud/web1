@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>My Portfolio - Home</title>
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <header>
+    <h1><font size="6">Welcome to My Portfolio</font></h1>
+    <p><font size="2">This is a simple HTML-only portfolio (no CSS) demonstrating semantic structure and multi-page linking.</font></p>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="hobbies.html">My Hobbies</a> |
+      <a href="media.html">My Favorite Media</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+    <hr />
+  </header>
+
+  <main>
+    <section>
+      <article>
+        <h2>About Me</h2>
+        <p>Hi — I'm [Your Name]. This portfolio shows my hobbies, favorite media and contact information.</p>
+        <p>Use the navigation above to visit other pages.</p>
+      </article>
+
+      <article>
+        <h2>Highlights</h2>
+        <ul>
+          <li>HTML structure & semantic tags</li>
+          <li>Internal links and navigation</li>
+          <li>Tables, lists, embedded media</li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>Quick Links</h2>
+        <p>Jump to sections:</p>
+        <a href="hobbies.html#online-game">Online Game (Hobbies)</a> |
+        <a href="media.html#videos">YouTube Videos (Media)</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <hr />
+    <p><small>Copyright &copy; <span id="year">2025</span> [Your Name].</small></p>
+  </footer>
+
+  <script>
+    // just to keep the footer year current (optional JS can be removed if not allowed)
+    var y = new Date().getFullYear();
+    document.getElementById('year').textContent = y;
+  </script>
+</body>
+</html>
